@@ -1,0 +1,164 @@
+ /* part-1 */
+ .part-1{
+    display: flex;
+    justify-content: space-between;
+    margin: 47px 150px;
+}
+.Awlad{
+    width:80px;
+    height:14px ;
+}
+.p-1-div-2{
+    width: 153px;
+    height: 22px;
+    padding: 11px 11px 24px;
+} 
+
+/* part-2 */
+
+.part-2{
+      background-image: url(/assets/Hero-bg.png);
+      background-repeat: no-repeat;   
+      background-position: center;    
+      background-size: cover;   
+         text-align: center;      
+}
+
+.img-1{
+      width: 198px;
+}
+
+.p-2{
+ 
+    font-size: 50px;
+}
+.btn{
+    padding: 11px;
+    background-color: black;
+    color: white;
+}  
+
+/* part-3 */
+.part-3{
+    width: 900px;
+    height: 1200px; 
+    margin-left: 15px;
+    padding: 40px 150px;
+}
+
+.p-3-div-1{
+    text-align: center;
+    margin: 70px;
+} 
+.p-3-div-2{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+} 
+.p-3-div-3{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+} 
+.p-3-div-4{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+} 
+.learn{}
+/* part-4 */
+.part-4{
+    text-align: center;
+}
+.p-4-div-1{
+    padding-bottom: 40px;
+}
+/* part-5 */
+.part-5{
+      width: 1000px;
+      height: 250px;
+      margin: 110px 15px 110px 90px;
+      gap: 50px; 
+      padding-bottom: 40px;
+
+}
+.html{
+    width: 290px;
+    height: 200px;
+    background-color: #EBEBEB;
+}
+.css{
+     width: 290px;
+    height: 200px;
+    background-color: rgb(224, 242, 253);
+} 
+.java{
+         width: 290px;
+    height: 200px;
+    background-color: #fdfae4;
+}
+.p-5-div-1{
+    text-align: center;
+    margin-bottom: 40px;
+}
+.p-5-div-2{
+    display: flex;
+    justify-content: space-evenly; text-align: center;
+}
+/* part-6 */
+.part-6{ 
+    padding-left: 70px;
+      width: 1100px;
+      height: 800px;     margin-bottom: 0px;
+}
+.p-6-div-1{
+    text-align: center;
+    padding-bottom: 40px;
+}
+.p6-div2{
+    display: flex;
+       justify-content: space-evenly;
+        width: 1100px;
+      height: 200px;
+}
+.p6-div3{
+    display: flex;
+       justify-content: space-evenly;
+        width: 1100px;
+      height: 200px;
+      
+}
+.p6-div4{
+    display: flex;
+       justify-content: space-evenly; 
+        width: 1100px;
+      height: 200px;
+      margin-bottom: 0px;
+}
+/* footer */
+.footer{
+    
+}
+.foot-div1{
+    background-image: url(/assets/handshake.jpg);
+     background-repeat: no-repeat;   
+      background-position: center;    
+      background-size: cover;  
+    width: 700px;
+    height: 150px;
+    text-align: center;
+     padding: 40px 80px 50px;
+     margin: 5px 0px 50px 200px;
+}
+.foot-in{
+    width: 300px;
+    height: 30px;
+}
+.foot-btn{
+    width: 100px;
+    height: 36px;
+}
+.foot-last{
+    display: flex;
+    justify-content: space-around;
+}
